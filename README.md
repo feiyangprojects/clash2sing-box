@@ -8,22 +8,22 @@
 
 |Name|Status|Note|
 |---|---|---|
-|AnyTLS|O||
-|HTTP|O|sing-box limitation: layer tls not supported|
-|Hysteria|O|sing-box limitation: protocol faketcp or wechat-video not supported|
-|Shadowsocks|O||
-|Snell|O||
-|Socks|O||
-|Trojan|?|Trojan-Go features not implemented|
-|TUIC|O||
-|Vmess|O|sing-box limitation: protocol tcp not supported|
-|VLESS|O|sing-box limitation: protocol tcp not supported|
+|AnyTLS|✅||
+|HTTP|✅|sing-box limitation: layer tls not supported|
+|Hysteria|✅|sing-box limitation: protocol faketcp or wechat-video not supported|
+|Shadowsocks|✅||
+|Snell|✅||
+|Socks|✅||
+|Trojan|⚠️|Trojan-Go features not implemented|
+|TUIC|✅||
+|Vmess|✅|sing-box limitation: protocol tcp not supported|
+|VLESS|✅|sing-box limitation: protocol tcp not supported|
 
 #### Options
 
 |Name|Status|Note|
 |---|---|---|
-|TCP-only|O||
+|TCP-only|✅||
 |IP Version|?|Only option `ip-version` is implemented|
 |TLS Certificate Pinning|?|Implemented via proprietary option `x-clash2singbox-certificate`|
 |TLS Certificate Public Key Pinning|?|Implemented via proprietary option `x-clash2singbox-certificate-public-key-sha256`|
