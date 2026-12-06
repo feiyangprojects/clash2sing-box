@@ -1,3 +1,4 @@
+#!/usr/bin/env node
 import * as fs from "node:fs";
 import { Command, ValidationError } from "@cliffy/command";
 

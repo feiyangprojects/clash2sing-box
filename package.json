@@ -1,10 +1,14 @@
 {
 	"name": "clash2sing-box",
-	"version": "0.2.1",
+	"version": "0.2.2",
 	"repository": {
 		"url": "https://github.com/feiyangprojects/clash2sing-box"
 	},
 	"type": "module",
+	"main": "./src/index.ts",
+	"bin": {
+		"clash2sing-box": "./src/index.ts"
+	},
 	"exports": {
 		".": "./src/index.ts",
 		"./types": "./src/libs/types.ts",
