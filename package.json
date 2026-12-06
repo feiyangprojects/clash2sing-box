@@ -6,7 +6,7 @@
 	},
 	"type": "module",
 	"exports": {
-		".": "./src/mod.ts",
+		".": "./src/index.ts",
 		"./types": "./src/libs/types.ts",
 		"./utils": "./src/libs/utils.ts"
 	},
