@@ -1,5 +1,7 @@
 # Clash2sing-box
 
+> Clash to sing-box configuration converter, with optional JSON mergeable support.
+
 ## About
 
 ### Features
